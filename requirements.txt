@@ -1,0 +1,32 @@
+# Python dependencies for rb10_APF_Proximity packages
+# ROS2 packages (rclpy, sensor_msgs, etc.) are installed via apt and should not be in venv
+# PyKDL is also installed via apt (python3-orocos-kdl or ros-humble-orocos-kdl)
+
+# Core scientific computing
+# Note: numpy<2.0 required for compatibility with opencv-python and other packages
+numpy>=1.20.0,<2.0
+
+# YAML file parsing
+PyYAML>=5.4.0
+
+# Setuptools for package installation
+setuptools>=45.0.0
+
+# Keyboard input handling
+pynput>=1.7.0
+
+# Data storage
+h5py>=3.6.0
+
+# Computer vision
+opencv-python>=4.5.0
+
+# RealSense camera support
+pyrealsense2>=2.50.0
+
+# Scientific computing
+scipy>=1.7.0
+
+# Multiple dispatch support
+multipledispatch>=0.6.0
+
